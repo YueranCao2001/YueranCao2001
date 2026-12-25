@@ -1,6 +1,8 @@
 ![Evren Cao · Forward Deployed Engineer](./evren.svg)
 
-I’m a Forward Deployed Engineer based in Shanghai. I work with manufacturing teams to assess what’s feasible on site, build the software and models, and see them through integration, testing and handover.
+**Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
+
+As a Forward Deployed Engineer, I work with manufacturing teams to understand how decisions are made on the shop floor. I test models and prototypes in the lab, then build and integrate the software on site, from the first trial through acceptance testing and handover.
 
 ### Engineering work
 
