@@ -1,32 +1,36 @@
-# Evren · Forward Deployed Engineer
+![Evren · Forward Deployed Engineer · Industrial AI, software and process control](./engineering.svg)
 
-I build industrial AI software with the people who use it. My work spans LLM applications, time-series forecasting and full-stack development.
+I work across machine learning, full-stack software and interactive graphics. Here are two questions behind my public projects.
 
-I built a **web and desktop workspace for engineering teams**. Project files, conversations and long-running jobs share a history, so users can pick up where they left off, trace a result to its sources and compare revisions before approving a change.
+### Can a model read a chart correctly and still get the answer wrong?
 
-### How I test these systems
+In [one of six independent LLM studies](https://github.com/YueranCao2001/learning-record/blob/main/practice/chart-vlm/overview.md), I tested a vision-language model on 48 chart questions. With a common answer format, LoRA tuning raised the score from **35 to 44 correct**. Asking for each value separately exposed a remaining failure mode. The model could read both numbers correctly and still calculate the wrong difference.
 
-- **Language models** — I check retrieval, routing and abstention separately. Comparing a base model and its adapters on the same cases makes it easier to tell what changed.
-- **Forecasts** — I replay past decisions using only information available at the time, then compare errors across forecast horizons and operating conditions.
-- **Software** — I test retries and dropped connections, check for duplicate work and verify that a previous version can be restored.
+[Explore all six studies](https://github.com/YueranCao2001/learning-record/tree/main/practice) · [Learning notes](https://github.com/YueranCao2001/learning-record)
 
-### Open work
+### How much can we compress a vision-language model?
 
 [**SurgClip**](https://github.com/YueranCao2001/surgclip) · First author, CSCWD 2026 · [Paper](https://ieeexplore.ieee.org/document/11582803)  
-How well can a lightweight CLIP adapter match surgical video frames to phase descriptions? I measured retrieval quality, storage and latency in separate experiments.
+I adapted CLIP to match surgical video frames to text descriptions, then tested how quantization and vector compression affected retrieval accuracy, storage and inference time.
 
-[**Learning Record**](https://github.com/YueranCao2001/learning-record) · [Experiments](https://github.com/YueranCao2001/learning-record/tree/main/practice)  
-Notes and reproducible comparisons on fine-tuning, citation quality, structured extraction and inference under load.
+At Georgetown, I taught parts of the NLP and LLM courses and received **two Outstanding Teaching Assistant Awards**. My earlier research covered surgical video analysis and financial NLP.
 
 <details>
-<summary>中文简介</summary>
+<summary>中文简介与公开研究</summary>
 
-我做工业 AI 与全栈开发，工作从客户现场的需求讨论开始，一直延伸到系统联调和交付。
+我从事机器学习、全栈开发和交互式图形相关工作。公开作品主要围绕视觉语言模型、模型压缩和大模型评测。
 
-我搭建的大模型工作台同时支持浏览器与桌面端。工程人员可以沿用之前的会话和项目资料，跟踪后台任务，回查证据，对照不同版本的结果。
-
-做时序预测与决策系统时，我会把数据还原到做出判断的那一刻，检查预测误差、约束条件和异常时的回退策略。我的公开研究聚焦视觉语言检索和模型压缩。
+- **六组大模型实验**　覆盖图表问答、意图路由、结构化抽取、领域适配、引用核验与推理压测。在 48 道独立图表题上，统一答案格式后，LoRA 微调让答对的题目从 35 道增加到 44 道。逐项追问后发现，模型可能读对两个数，却算错差值。
+- **SurgClip**　作为第一作者在 CSCWD 2026 发表研究，探索如何让手术视频关键帧与文字描述准确匹配，分别评估量化和向量压缩对检索质量、存储和推理耗时的影响。
+- **研究与教学**　曾参与手术视频分析和金融自然语言处理研究。在乔治城大学承担自然语言处理和大语言模型课程的部分授课工作，两次获得优秀助教奖。
 
 </details>
 
-<sub>Python · TypeScript · SQL · PyTorch · React · Electron · FastAPI · Docker</sub>
+<details>
+<summary>Technical interests · 技术方向</summary>
+
+- Language models, retrieval, multimodal learning and evaluation
+- Time-series modeling, simulation and optimization
+- Full-stack software, computer graphics and spatial interaction
+
+</details>
