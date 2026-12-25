@@ -1,24 +1,26 @@
 ![Evren Cao · Forward Deployed Engineer](./evren.svg)
 
-I’m a Shanghai-based engineer building AI systems for manufacturing. I work directly with customers, from the first walk through a workshop to feasibility reviews, full-stack development and on-site acceptance testing.
+I’m a Forward Deployed Engineer based in Shanghai. I work with manufacturing teams to assess what’s feasible on site, build the software and models, and see them through integration, testing and handover.
 
-### What I build
+### Engineering work
 
-**LLM platforms** · I built a web and desktop workspace where engineers can search technical references, run tools, draft documents and check revisions against the original sources.
+**LLM platforms** · I built a shared workspace for web and desktop. Engineers can search technical references, run tools and draft documents in one place. They can review changes alongside the source material and earlier versions.
 
-**Forecasting and control** · I develop time-series models and use simulation and historical replay to compare control strategies under operating constraints.
+**Forecasting and control** · I develop multi-step forecasts from industrial time series. Historical replay and simulation let me compare candidate strategies against current practice, test operating limits and identify when a decision needs human review.
 
-**Industrial software** · My work spans APIs for long-running jobs, local inference and interactive 3D models that help teams check layouts and mechanical assemblies.
+**3D engineering** · I build interactive models of workshops and mechanical assemblies. Teams can change dimensions, inspect cross-sections and check clearances before committing to a design.
 
-### Selected work
+**Systems and delivery** · I develop APIs, data services and local inference tools. During trial runs, I trace discrepancies between software and field readings, reproduce failures and verify fixes with the people who use the system.
 
-- [SurgClip](https://github.com/YueranCao2001/surgclip) · First author, [CSCWD 2026](https://ieeexplore.ieee.org/document/11582803). Adapted CLIP to surgical video and measured retrieval accuracy, storage and inference cost.
-- [Time-series optimization](https://github.com/YueranCao2001/time-series-process-forecast-optimization) · Tested multi-step forecasts on 35 held-out trials and evaluated constrained decisions in simulation.
-- [Model compression](https://github.com/YueranCao2001/cnn-approx-compression) · Compared pruning and quantization on two CNN architectures, tracking accuracy and CPU latency separately.
+### Publication
 
-At Georgetown University, I taught sessions on NLP and large language models and received two Outstanding Teaching Assistant Awards.
+**[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code and experiments](https://github.com/YueranCao2001/surgclip)  
+I adapted CLIP for surgical video retrieval and measured how quantization and vector compression affect accuracy, storage and latency.
 
-**AI & data** · Python, PyTorch, Transformers, LoRA, scikit-learn, PostgreSQL  
-**Software & graphics** · TypeScript, React, Electron, FastAPI, Docker, C++, Three.js, Unity
+### Technical stack
 
-[LinkedIn](https://www.linkedin.com/in/yueran-cao-50bb88328/) · [Hugging Face](https://huggingface.co/YueranCao2001) · [Kaggle](https://www.kaggle.com/yuerancao2001) · [Technical notes](https://github.com/YueranCao2001/learning-record/blob/main/topics/README.md)
+**Models & data** · Python, PyTorch, Transformers, scikit-learn, SciPy, SQL  
+**Applications & 3D** · TypeScript, React, Electron, Three.js, C++  
+**Infrastructure** · FastAPI, PostgreSQL, Redis, Docker, Linux, Playwright
+
+[LinkedIn](https://www.linkedin.com/in/yueran-cao-50bb88328/) · [Hugging Face](https://huggingface.co/YueranCao2001) · [Kaggle](https://www.kaggle.com/yuerancao2001)
