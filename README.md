@@ -2,22 +2,29 @@
 
 **Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
 
-As a Forward Deployed Engineer, I work with manufacturing teams to understand how decisions are made on the shop floor. I test models and prototypes in the lab, then build and integrate the software on site, from the first trial through acceptance testing and handover.
+I build AI systems and industrial software for manufacturing teams. My work starts on the shop floor, where operators walk me through the decisions they make and the limits they work within. After testing models and prototypes in the lab, I work with those teams to integrate the software, run field trials and hand it over.
 
 ### Engineering work
 
-**LLM platforms** · I built a shared workspace for web and desktop. Engineers can search technical references, run tools and draft documents in one place. They can review changes alongside the source material and earlier versions.
+![Illustrations of an LLM workspace with source review, a time-series forecast and an exploded mechanical assembly](./figures/engineering.svg)
 
-**Forecasting and control** · I develop multi-step forecasts from industrial time series. Historical replay and simulation let me compare candidate strategies against current practice, test operating limits and identify when a decision needs human review.
+**LLM platforms** · I built a web and desktop workspace where engineers can search technical references, run tools and draft documents. Long tasks run in the background. Reviewers can trace citations to the original text and compare drafts side by side.
 
-**3D engineering** · I build interactive models of workshops and mechanical assemblies. Teams can change dimensions, inspect cross-sections and check clearances before committing to a design.
+**Forecasting and control** · I develop models that forecast several steps ahead from production data. Historical replay and simulation let me compare strategies, test operating limits and identify when an operator should step in.
 
-**Systems and delivery** · I develop APIs, data services and local inference tools. During trial runs, I trace discrepancies between software and field readings, reproduce failures and verify fixes with the people who use the system.
+**Interactive 3D** · I built tools for reviewing workshop layouts and mechanical assemblies. Engineers can adjust dimensions, inspect cross-sections and check clearances before committing to a design.
+
+**Systems integration** · I develop APIs, data services and on-site inference software. When a dashboard disagrees with a field reading, I trace the signal through the system, reproduce the fault and verify the fix with operators.
 
 ### Publication
 
-**[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code and experiments](https://github.com/YueranCao2001/surgclip)  
-I adapted CLIP for surgical video retrieval and measured how quantization and vector compression affect accuracy, storage and latency.
+**[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code and experiments](https://github.com/YueranCao2001/surgclip)
+
+I adapted CLIP to rank seven surgical phase descriptions for each video frame. I measured retrieval accuracy and estimated storage savings from vector compression. In a separate CPU benchmark, quantizing the adapter to INT8 cut its file size by 74.7% but more than tripled its latency.
+
+[![Adapter-only benchmark. FP32 to INT8 reduced file size from 2.006 to 0.507 MiB and raised CPU latency from 0.0474 to 0.1605 ms.](./figures/surgclip.svg)](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json)
+
+Adapter only, excluding the CLIP backbone · [Benchmark data](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json)
 
 ### Technical stack
 

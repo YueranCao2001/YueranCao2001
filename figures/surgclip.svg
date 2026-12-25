@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" role="img" aria-labelledby="title desc">
+<title id="title">SurgClip · FP32 and INT8 adapter benchmarks</title>
+<desc id="desc">File size fell from 2.006 to 0.507 MiB. CPU latency rose from 0.0474 to 0.1605 ms. Both charts start at zero. The CLIP backbone is excluded.</desc>
+<style>
+svg{--paper:#f7f6f0;--ink:#142d45;--blue:#2f68ad;--accent:#117d78;--line:#a9bfcc;--fog:#dce8f4;--mist:#c4e4e2;--face:#fffefa;--steel:#97b7d7}
+@media(prefers-color-scheme:dark){svg{--paper:#101e2a;--ink:#e3effa;--blue:#79b8ff;--accent:#5ad7cd;--line:#4f6d81;--fog:#1c374f;--mist:#1b494e;--face:#162b3d;--steel:#30567b}}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink);font-weight:550}
+path,rect,circle,ellipse{stroke-linejoin:round;stroke-linecap:round}
+</style>
+<rect width="920" height="210" rx="14" fill="var(--paper)"/>
+<path d="M460 24V190" stroke="var(--line)"/>
+<g text-anchor="start" fill="none"><g transform="translate(32 0)">
+<text y="50" font-size="30" font-weight="600">Adapter file · MiB</text>
+<path d="M0 71H396" stroke="var(--line)"/><text y="117" font-size="26">FP32</text>
+<rect x="84" y="97" height="22" rx="3" width="204" fill="var(--fog)"/>
+<rect x="84" y="97" height="22" width="204.000" rx="3" fill="var(--blue)"/>
+<text x="396" y="117" text-anchor="end" font-size="26" style="font-variant-numeric:tabular-nums">2.006</text>
+<text y="170" font-size="26">INT8</text>
+<rect x="84" y="150" height="22" rx="3" width="204" fill="var(--fog)"/>
+<rect x="84" y="150" height="22" width="51.596" rx="3" fill="var(--accent)"/>
+<text x="396" y="170" text-anchor="end" font-size="26" style="font-variant-numeric:tabular-nums">0.507</text>
+</g><g transform="translate(490 0)">
+<text y="50" font-size="30" font-weight="600">CPU latency · ms</text>
+<path d="M0 71H396" stroke="var(--line)"/><text y="117" font-size="26">FP32</text>
+<rect x="84" y="97" height="22" rx="3" width="204" fill="var(--fog)"/>
+<rect x="84" y="97" height="22" width="60.188" rx="3" fill="var(--blue)"/>
+<text x="396" y="117" text-anchor="end" font-size="26" style="font-variant-numeric:tabular-nums">0.0474</text>
+<text y="170" font-size="26">INT8</text>
+<rect x="84" y="150" height="22" rx="3" width="204" fill="var(--fog)"/>
+<rect x="84" y="150" height="22" width="204.000" rx="3" fill="var(--accent)"/>
+<text x="396" y="170" text-anchor="end" font-size="26" style="font-variant-numeric:tabular-nums">0.1605</text>
+</g></g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="263" viewBox="0 0 920 263" role="img" aria-labelledby="title desc">
+<title id="title">Engineering work</title>
+<desc id="desc">Illustrations of a source-linked draft, a time-series forecast with an uncertainty band, and an exploded view of a parametric assembly. The drawings and signals are illustrative.</desc>
+<style>
+svg{--paper:#f7f6f0;--ink:#142d45;--blue:#2f68ad;--accent:#117d78;--line:#a9bfcc;--fog:#dce8f4;--mist:#c4e4e2;--face:#fffefa;--steel:#97b7d7}
+@media(prefers-color-scheme:dark){svg{--paper:#101e2a;--ink:#e3effa;--blue:#79b8ff;--accent:#5ad7cd;--line:#4f6d81;--fog:#1c374f;--mist:#1b494e;--face:#162b3d;--steel:#30567b}}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink);font-weight:550}
+path,rect,circle,ellipse{stroke-linejoin:round;stroke-linecap:round}
+</style>
+<rect width="920" height="263" rx="14" fill="var(--paper)"/>
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".88" fill="var(--line)"/></pattern>
+<linearGradient id="metal"><stop stop-color="var(--steel)"/><stop offset=".36" stop-color="var(--face)"/><stop offset=".72" stop-color="var(--fog)"/><stop offset="1" stop-color="var(--steel)"/></linearGradient>
+<linearGradient id="fan" x2="1" y2=".1"><stop stop-color="var(--accent)" stop-opacity=".04"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".32"/></linearGradient>
+<g id="plate" stroke="var(--blue)" stroke-width="1.7">
+<path fill="url(#metal)" d="M-85 0v11q0 4 5 6l70 30q10 4 20 0l70-30q5-2 5-6V0"/>
+<path fill="var(--fog)" d="M-80-5l70-30q10-4 20 0L80-5q10 5 0 10L10 35q-10 4-20 0L-80 5q-10-5 0-10Z"/>
+<ellipse rx="45" ry="20" fill="var(--face)"/>
+<ellipse rx="31" ry="13" fill="var(--steel)"/>
+<path d="M-30 3Q0-14 30 3" fill="none" stroke-width="1"/>
+<g fill="var(--blue)" stroke="none"><ellipse cx="-64" rx="6" ry="2.8"/><ellipse cx="64" rx="6" ry="2.8"/><ellipse cy="28" rx="6" ry="2.8"/><ellipse cy="-28" rx="6" ry="2.8"/></g>
+</g>
+</defs>
+<path stroke="var(--line)" d="M307 26V232M613 26V232" opacity=".68"/>
+<rect x="21" y="12" width="878" height="186" fill="url(#dots)" opacity=".42"/>
+<g fill="none" stroke-width="2" stroke="var(--blue)">
+<g transform="translate(33 22)">
+<rect x="4" y="6" width="192" height="134" rx="8" fill="var(--fog)"/>
+<rect x="12" y="13" width="192" height="134" rx="8" fill="var(--face)"/>
+<path d="M12 37H204M61 37V147" stroke="var(--line)" stroke-width="1.6"/>
+<g fill="var(--blue)" stroke="none"><circle cx="25" cy="25" r="2.8"/><circle cx="35" cy="25" r="2.8"/><circle cx="45" cy="25" r="2.8"/></g>
+<path d="M26 54h20m-20 13h16m-16 13h21m-21 13h13m-13 13h18m-18 13h20" stroke="var(--line)" stroke-width="3"/>
+<path d="M26 67h17" stroke="var(--blue)" stroke-width="4"/>
+<path d="M78 53h55m-55 13h96m-96 12h72m-72 12h81m-81 13h52m-52 13h30" stroke="var(--line)" stroke-width="3"/>
+<path d="M78 53h55" stroke="var(--blue)" stroke-width="5"/>
+<rect x="76" y="74" width="54" height="9" rx="2" fill="var(--mist)" stroke="var(--accent)" stroke-width="1.5"/>
+<rect x="132" y="86" width="105" height="77" rx="6" fill="var(--paper)" stroke="var(--accent)"/>
+<path d="M110 79V109Q110 119 119 119H145" stroke="var(--accent)" stroke-dasharray="3 4"/>
+<circle cx="110" cy="79" r="3.5" fill="var(--accent)" stroke="none"/>
+<path d="M147 103h41m-41 14h66m-66 13h39m-39 14h24" stroke-width="3" stroke="var(--accent)"/>
+<circle cx="217" cy="144" r="17" fill="var(--accent)" stroke="var(--paper)" stroke-width="3"/>
+<path d="M210 144l5 5 9-10" stroke="var(--paper)" stroke-width="3"/>
+</g>
+<g transform="translate(339 28)">
+<g stroke="var(--line)" stroke-width="1.2"><path d="M0 25H240M0 64H240M0 103H240M0 142H240M0 25v117M48 25v117M96 25v117M144 25v117M192 25v117M240 25v117"/></g>
+<path d="M124 15V157" stroke="var(--blue)" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M124 78C138 55 148 39 164 42S192 65 207 36Q224 6 241 4V94C209 100 203 130 182 112S147 92 124 78Z" fill="url(#fan)" stroke="none"/>
+<path d="M0 117L11 109 21 116 34 90 42 97 53 60 65 58 71 46 83 87 93 76 102 99 116 90 124 78" stroke-width="3.4"/>
+<path d="M124 78C141 61 153 54 168 69S190 94 202 75 221 52 240 49" stroke="var(--accent)" stroke-width="3.6" stroke-dasharray="7 6"/>
+<g fill="var(--face)" stroke-width="2.6"><circle cx="34" cy="90" r="4"/><circle cx="71" cy="46" r="4"/><circle cx="102" cy="99" r="4"/><circle cx="124" cy="78" r="6"/><circle cx="240" cy="49" r="4" stroke="var(--accent)"/></g>
+<path stroke="var(--line)" d="M0 153v5M24 153v3M48 153v5M72 153v3M96 153v5M120 153v3M144 153v5M168 153v3M192 153v5M216 153v3M240 153v5"/>
+</g>
+<g transform="translate(766 102)">
+<path d="M-102 0H106M-64-57V40M64-57V40M0-93V102" stroke-dasharray="3 5" stroke="var(--line)" stroke-width="1.8"/>
+<use href="#plate" y="48"/>
+<path d="M-44 5v14a44 19 0 1 0 88 0V5" fill="var(--mist)" stroke="var(--accent)"/>
+<ellipse cy="5" rx="44" ry="19" fill="var(--face)" stroke="var(--accent)"/>
+<ellipse cy="5" rx="30" ry="12" fill="var(--mist)" stroke="var(--accent)"/>
+<use href="#plate" y="-52"/>
+<g stroke="var(--accent)" stroke-width="1.55">
+<path d="M90-51h22M90 46h22M104-50v95M100-45l4-6 4 6m-8 85 4 6 4-6M-88-51h-18M-88 48h-18"/>
+<path d="M-50-2l-32 15h-28"/><circle cx="-50" cy="-2" r="3.5" fill="var(--accent)"/></g>
+</g>
+</g>
+<g text-anchor="middle" font-size="26"><text x="153" y="234">LLM workspace</text><text x="460" y="234">Forecasting</text><text x="766" y="234">3D assembly</text></g>
+</svg>
