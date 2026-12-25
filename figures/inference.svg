@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="279" viewBox="0 0 920 279" role="img" aria-labelledby="title desc">
+<title id="title">Qwen3 8B · queue time under steady and bursty load</title>
+<desc id="desc">Each row shows a representative 12.8-second arrival pattern. At 1.25 requests per second, p90 queue time rose from 7.24 ms for even spacing to 1,482.70 ms for bursts of four. Both tests completed 80 requests.</desc>
+<style>
+svg{--paper:#f7f6f0;--ink:#142d45;--blue:#2f68ad;--accent:#117d78;--line:#a9bfcc;--fog:#dce8f4;--mist:#c4e4e2;--face:#fffefa;--steel:#97b7d7}
+@media(prefers-color-scheme:dark){svg{--paper:#101e2a;--ink:#e3effa;--blue:#79b8ff;--accent:#5ad7cd;--line:#4f6d81;--fog:#1c374f;--mist:#1b494e;--face:#162b3d;--steel:#30567b}}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink);font-weight:550}
+path,rect,circle,ellipse{stroke-linejoin:round;stroke-linecap:round}
+</style>
+<rect width="920" height="279" rx="14" fill="var(--paper)"/>
+<g font-size="24"><text x="32" y="44">Arrival pattern</text><text x="253" y="44" style="fill:var(--blue)">12.8 s window</text>
+<text x="887" y="44" text-anchor="end">p90 queue time</text></g>
+<path d="M32 63H888M32 146H888" stroke="var(--line)" opacity=".7"/>
+<path d="M255 77V220M358 77V220M461 77V220M564 77V220M667 77V220" stroke="var(--line)" stroke-dasharray="3 5" />
+<g font-size="25"><text x="32" y="115">Evenly spaced</text><text x="32" y="195">Bursts of four</text></g>
+<g text-anchor="end" font-size="33" style="font-variant-numeric:tabular-nums"><text x="887" y="116" style="fill:var(--blue)">7.24 ms</text><text x="887" y="196" style="fill:var(--accent)">1,482.70 ms</text></g>
+<path d="M255 106H667M255 187H667" stroke="var(--line)" opacity=".72"/>
+<g stroke="var(--paper)" stroke-width="1.2"><circle cx="255" cy="106" r="7.4" fill="var(--blue)"/><circle cx="255" cy="166" r="6.9" fill="var(--accent)"/>
+<circle cx="280.75" cy="106" r="7.4" fill="var(--blue)"/><circle cx="255" cy="180" r="6.9" fill="var(--accent)"/>
+<circle cx="306.5" cy="106" r="7.4" fill="var(--blue)"/><circle cx="255" cy="194" r="6.9" fill="var(--accent)"/>
+<circle cx="332.25" cy="106" r="7.4" fill="var(--blue)"/><circle cx="255" cy="208" r="6.9" fill="var(--accent)"/>
+<circle cx="358" cy="106" r="7.4" fill="var(--blue)"/><circle cx="358" cy="166" r="6.9" fill="var(--accent)"/>
+<circle cx="383.75" cy="106" r="7.4" fill="var(--blue)"/><circle cx="358" cy="180" r="6.9" fill="var(--accent)"/>
+<circle cx="409.5" cy="106" r="7.4" fill="var(--blue)"/><circle cx="358" cy="194" r="6.9" fill="var(--accent)"/>
+<circle cx="435.25" cy="106" r="7.4" fill="var(--blue)"/><circle cx="358" cy="208" r="6.9" fill="var(--accent)"/>
+<circle cx="461" cy="106" r="7.4" fill="var(--blue)"/><circle cx="461" cy="166" r="6.9" fill="var(--accent)"/>
+<circle cx="486.75" cy="106" r="7.4" fill="var(--blue)"/><circle cx="461" cy="180" r="6.9" fill="var(--accent)"/>
+<circle cx="512.5" cy="106" r="7.4" fill="var(--blue)"/><circle cx="461" cy="194" r="6.9" fill="var(--accent)"/>
+<circle cx="538.25" cy="106" r="7.4" fill="var(--blue)"/><circle cx="461" cy="208" r="6.9" fill="var(--accent)"/>
+<circle cx="564" cy="106" r="7.4" fill="var(--blue)"/><circle cx="564" cy="166" r="6.9" fill="var(--accent)"/>
+<circle cx="589.75" cy="106" r="7.4" fill="var(--blue)"/><circle cx="564" cy="180" r="6.9" fill="var(--accent)"/>
+<circle cx="615.5" cy="106" r="7.4" fill="var(--blue)"/><circle cx="564" cy="194" r="6.9" fill="var(--accent)"/>
+<circle cx="641.25" cy="106" r="7.4" fill="var(--blue)"/><circle cx="564" cy="208" r="6.9" fill="var(--accent)"/>
+</g>
+<g font-size="19"><text x="32" y="253" style="fill:var(--blue)">One dot per request</text><text x="887" y="253" text-anchor="end">1.25 requests/s · 80 completed per run</text></g>
+</svg>
