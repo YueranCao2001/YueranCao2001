@@ -1,4 +1,4 @@
-![Evren · Forward Deployed Engineer · Industrial AI, software and process control](./engineering.svg)
+![Evren · Forward Deployed Engineer · Industrial AI, software and process control](https://raw.githubusercontent.com/YueranCao2001/YueranCao2001/0c6229c9fdc435a614b13fe97fe188ff4024bf90/engineering.svg)
 
 I work across machine learning, full-stack software and interactive graphics. Here are two questions behind my public projects.
 
