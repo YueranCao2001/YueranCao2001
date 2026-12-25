@@ -2,42 +2,46 @@
 
 **Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
 
-I build AI systems and industrial software for manufacturers. My role combines fieldwork with model validation, full-stack development and on-site delivery. Recent projects include an engineering workspace powered by language models and tools for testing production decisions in simulation.
+I build AI systems and industrial software for manufacturers. Working alongside engineers and operators, I turn observations from the production floor into prototypes, validate the models and develop the software through on-site trials and handover.
 
-### Engineering work
+### An LLM workspace for engineering design
 
-![Concept drawing of a production floor with an exploded mechanical assembly, connected workstations and a forecast](./figures/engineering.svg)
+In the web and desktop workspace I built, engineers can search specifications, run calculations and inspect 3D models in one conversation. The language model locates the source and extracts the proposed change. The software checks values, units, permissions and physical constraints before running a calculation.
 
-**LLM platforms** · The web and desktop workspace connects project files, conversations and engineering tools. A language model interprets requests and locates the relevant passages. Deterministic checks verify values, units and permissions before calculations run.
+For example, an engineer can trace a revised bore diameter from the specification to the model and drawing, then check the calculation report and parts list before signing off.
 
-**3D design** · A single dimension change can affect the model, drawings and bill of materials. Engineers can inspect a cross-section, check clearances and compare revisions side by side before signing off.
+![Illustrative example of a 30 mm bore traced from a revised specification to a 3D model and its drawing.](./figures/design-review.svg)
 
-**Forecasting and optimization** · Offline simulations use multi-step forecasts to compare operating strategies. One study weighed water quality against energy use. Another mapped product quality risk against the cost of changing process settings.
+### Forecasting and production decisions
 
-**Systems integration** · I developed monitoring tools, electronic batch records and on-site inference services. When a display and a sensor disagree, replaying commands and readings on the same timeline helps pinpoint the fault.
+My backtests use only the data available when each forecast was made. In this example, a sample was collected at 09:00, but the lab reported the result at 11:00. Only the sensor readings were available for the 10:00 forecast.
 
-### Inference under load
+![Illustrative timeline showing why a lab result reported at 11:00 cannot inform a 10:00 forecast, even if the sample was collected at 09:00.](./figures/forecast-cutoff.svg)
 
-Two local tests ran Qwen3 8B on a single RTX 5070 at the same average rate. Switching from evenly spaced requests to bursts of four every 3.2 seconds pushed p90 queue time from **7.24 ms to 1,482.70 ms**. Both runs completed all 80 requests.
+I paired multi-step forecasts with offline simulations to compare operating strategies. One study examined energy use under water quality constraints. Another estimated how much a change in process settings could reduce quality risk and what the adjustment would cost.
 
-[![Queue time for evenly spaced requests and bursts of four. Each dot represents one arrival in a 12.8-second window.](./figures/inference.svg)](https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md)
+### Production software and deployment
 
-[Load test and setup](https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md) · [Routing evaluation](https://github.com/YueranCao2001/learning-record/blob/main/practice/intent-routing/model-card-rejection-v2.md) · [Retrieval and citation checks](https://github.com/YueranCao2001/learning-record/blob/main/practice/rag-baseline/closeout-20261222.md)
+I developed monitoring tools that align commands, equipment acknowledgments and sensor readings to distinguish a missed command from a delayed response. Electronic batch records preserve the reason for each correction and the original value, then flag affected entries for review.
+
+For sites with limited connectivity, I package inference services for offline installation and test recovery after network interruptions.
 
 ### Publication
 
-**[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code and experiments](https://github.com/YueranCao2001/surgclip)
+**[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code](https://github.com/YueranCao2001/surgclip) · [Retrieval results](https://github.com/YueranCao2001/surgclip/blob/main/results/overall_accuracy_summary.csv)
 
-SurgClip adapts CLIP to rank seven surgical phase descriptions for each video frame. Separate tests measured retrieval accuracy and assessed vector compression. Quantizing the adapter to INT8 cut file size by **74.7%** but more than tripled CPU latency in this benchmark.
+SurgClip ranks seven surgical phase descriptions for each video frame. I trained a lightweight CLIP adapter that raised Top-1 accuracy from **17.77% to 51.55%**. The full Cholec80 index includes training frames, so these scores do not measure generalization to unseen videos.
 
-[![Adapter-only benchmark. FP32 to INT8 reduced file size from 2.006 to 0.507 MiB and raised CPU latency from 0.0474 to 0.1605 ms.](./figures/surgclip.svg)](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json)
+[![Across 184,578 frames, Top-1 rose from 17.77% to 51.55% and Top-5 from 83.96% to 96.18%.](./figures/phase-ranking.svg)](https://github.com/YueranCao2001/surgclip/blob/main/results/overall_accuracy_summary.csv)
 
-Adapter only, excluding the CLIP backbone · [Benchmark data](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json)
+In a separate [CPU benchmark](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json), INT8 quantization shrank the adapter file by **74.7%** but more than tripled its latency. This test covered the adapter alone.
 
-### Technical stack
+### Tools and open experiments
 
 **Models and data** · Python, PyTorch, Transformers, LoRA, scikit-learn, SciPy, SQL  
 **Applications and 3D** · TypeScript, React, Electron, Three.js, WebGL, C++  
 **Services and deployment** · FastAPI, PostgreSQL, SQLite, Redis, Docker, Linux, Playwright
+
+[Local inference under burst traffic](https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md) · [Intent routing and rejection](https://github.com/YueranCao2001/learning-record/blob/main/practice/intent-routing/model-card-rejection-v2.md) · [Retrieval and citation checks](https://github.com/YueranCao2001/learning-record/blob/main/practice/rag-baseline/closeout-20261222.md)
 
 [LinkedIn](https://www.linkedin.com/in/yueran-cao-50bb88328/) · [Hugging Face](https://huggingface.co/YueranCao2001) · [Kaggle](https://www.kaggle.com/yuerancao2001)
