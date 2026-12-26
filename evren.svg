@@ -1,19 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222" width="920" height="222" role="img" aria-labelledby="title desc">
 <title id="title">Evren Cao · Forward Deployed Engineer</title><desc id="desc">Engineering workspace with a three-dimensional model and tool panels.</desc>
 <style>svg{--paper:#f8f5ee;--base:#faf8f2;--ice:#e1ebf8;--ink:#142942;--sky:#2b5693;--lit:#1d59b0;--blue:#2b66b9;--mid:#284978;--aux:#647d9e;--muted:#496078;--line:#b9cbdc;--sea:#006d67;--fog:#d3eee9;--point:#fffdf6} @media(prefers-color-scheme:dark){svg{--paper:#0c1822;--base:#0b1a23;--ice:#163355;--ink:#ebf4ff;--sky:#a4cfff;--lit:#57e3ff;--blue:#67caff;--mid:#c0dfff;--aux:#89adcf;--muted:#b3cbe2;--line:#375471;--sea:#67e1cb;--fog:#184346;--point:#0e1e2c}} text{font-variant-numeric:tabular-nums}path,ellipse,rect{stroke-linejoin:round;stroke-linecap:round}@media (prefers-reduced-motion:no-preference){
- .flock{animation:gather 1.9s cubic-bezier(.2,.65,.32,1) var(--lag) both}
- .wire{animation:sketch 2.05s ease-out both}
- .breathe{animation:rock 12s ease-in-out 2.25s infinite}
- .f2{animation:gather 1.9s cubic-bezier(.2,.65,.32,1) var(--lag) both,signal 7.8s ease-in-out calc(2.8s + var(--lag)) infinite}
- .f0{animation:gather 1.9s cubic-bezier(.2,.65,.32,1) var(--lag) both,drift 14s ease-in-out calc(3.8s + var(--lag)) infinite}
+ .flock{animation:gather 4.2s cubic-bezier(.33,.06,.19,1) var(--lag) both}
+ .wire{animation:sketch 4.6s ease-in-out both}
+ .breathe{animation:rock 18s ease-in-out 4.8s infinite}
+ .f2{animation:gather 4.2s cubic-bezier(.33,.06,.19,1) var(--lag) both,signal 12s ease-in-out calc(4.6s + var(--lag)) infinite}
+ .f0{animation:gather 4.2s cubic-bezier(.33,.06,.19,1) var(--lag) both,drift 21s ease-in-out calc(5s + var(--lag)) infinite}
  @keyframes gather{
-  0%{transform:translate(var(--dx),var(--dy)) rotate(var(--turn)) scale(1.26,.72);opacity:.24}
-  42%{transform:translate(var(--bend),var(--lift)) rotate(var(--roll)) scale(1.05,.65);opacity:.56}
+  0%{transform:translate(var(--dx),var(--dy)) rotate(var(--turn)) scale(1.12,.84);opacity:.18}
   100%{transform:translate(0,0) rotate(0deg) scale(1);opacity:1}}
- @keyframes sketch{0%,48%{opacity:.58}100%{opacity:1}}
- @keyframes rock{0%,100%{transform:translateY(0) skewY(0deg)}50%{transform:translateY(-4px) skewY(-1.1deg)}}
- @keyframes signal{0%,19%,100%{opacity:1}9%{opacity:.6}}
- @keyframes drift{0%,59%,84%,100%{transform:translate(0,0);opacity:1}68%{transform:translate(calc(var(--dx)*.16),calc(var(--dy)*.19));opacity:.18}}
+ @keyframes sketch{0%,25%{opacity:.57}100%{opacity:1}}
+ @keyframes rock{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+ @keyframes signal{0%,32%,100%{opacity:1}16%{opacity:.76}}
+ @keyframes drift{0%,30%,86%,100%{transform:translate(0,0);opacity:1}58%{transform:translate(calc(var(--dx)*.024),calc(var(--dy)*.03));opacity:.84}}
 }</style>
 <defs><linearGradient id="surface" x1="0" y1=".1" x2="1" y2=".45"><stop stop-color="var(--base)"/><stop offset=".52" stop-color="var(--paper)"/><stop offset="1" stop-color="var(--ice)"/></linearGradient><radialGradient id="halo"><stop stop-color="var(--ice)" stop-opacity=".95"/><stop offset="1" stop-color="var(--ice)" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect x="0" y="0" width="920" height="222" rx="16"/></clipPath></defs>
 <g clip-path="url(#frame)"><rect width="920" height="222" fill="url(#surface)"/><g transform="translate(707 111)"><ellipse rx="264" ry="185" fill="url(#halo)"/><g stroke="var(--line)" stroke-width=".95" fill="none"><ellipse rx="187" ry="71" transform="rotate(-16)" opacity=".74"/><ellipse rx="196" ry="74" transform="rotate(17)" stroke-dasharray="2 5" opacity=".89"/></g></g>

@@ -10,7 +10,7 @@ I design, build and commission **AI systems and industrial software for manufact
 
 The web and desktop workspace I built brings specifications, calculations and 3D modeling into one conversation. A language model extracts design parameters and links them to the source text. The software checks units, limits and permissions. If two sources disagree, the engineer resolves the conflict before calculations run.
 
-**3D modeling jobs can finish out of order.** I tied each job to the design revision it started from. Before saving a result, the worker checks that the revision is current and the job’s lease is still valid. This keeps a late result from overwriting a newer design. At sign-off, engineers can check the model, drawings and parts list against one revision.
+**3D modeling jobs can finish out of order.** I tied each job to the design revision it started from. Before accepting a result, the service checks that the revision is current and the job’s lease is still valid. This keeps a late result from overwriting a newer design. For supported designs, engineers can check the model, drawings and parts list against the same revision before sign-off.
 
 <a href="https://yuerancao2001.github.io/en/#projects/assembly"><picture><source media="(max-width: 700px)" srcset="./figures/compact/design-review.svg"><img src="./figures/design-review.svg" alt="Illustrative revision from a 24 mm bore to 30 mm. The older model is superseded and the current one goes to review. Explore the 3D assembly."></picture></a>
 
