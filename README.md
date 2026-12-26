@@ -20,7 +20,7 @@ In offline simulations for water treatment, I used rolling forecasts to compare 
 
 **Backtests use only data available at forecast time.** For a sample collected at 09:00, a lab result reported at 11:00 cannot inform the 10:00 forecast.
 
-<a href="https://yuerancao2001.github.io/en/#projects/forecast"><picture><source media="(max-width: 700px)" srcset="./figures/compact/forecast-cutoff.svg"><img src="./figures/forecast-cutoff.svg" alt="Illustrative water treatment forecast. The 10:00 forecast excludes the result reported at 11:00. Explore forecasting and historical replay."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/alignment"><picture><source media="(max-width: 700px)" srcset="./figures/compact/forecast-cutoff.svg"><img src="./figures/forecast-cutoff.svg" alt="Illustrative water treatment forecast. The 10:00 forecast excludes the result reported at 11:00. Explore how forecast inputs are aligned by availability time."></picture></a>
 
 ### [Production monitoring and on-site integration](https://yuerancao2001.github.io/en/#projects/integration)
 
