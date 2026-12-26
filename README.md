@@ -2,7 +2,7 @@
 
 **[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
-I design, build and commission **AI systems and industrial software for manufacturers**. On site, I work with engineers and operators to decide what to automate, where human approval is essential and how to verify the system before handover. I then build the software across the stack, from model services and data pipelines to 3D design tools and production dashboards.
+I design, build and commission **AI systems and industrial software for manufacturers**. My work spans the full stack, from model services and data pipelines to 3D design tools and production dashboards. On site, I work with engineers and operators to define what to automate, which decisions need human approval and how to verify the system before handover.
 
 **Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
 
