@@ -10,7 +10,7 @@ I design, build and commission **AI systems and industrial software for manufact
 
 The web and desktop workspace I built brings specifications, calculations and 3D modeling into one conversation. A language model extracts design parameters and links them to the source text. The software checks units, limits and permissions. If two sources disagree, the engineer resolves the conflict before calculations run.
 
-**3D modeling jobs can finish out of order.** I tied each job to the design revision it started from. Before saving a result, the worker checks that the revision is current and its lease is valid. This keeps a late result from overwriting a newer design. At sign-off, engineers can check the model, drawings and parts list against one revision.
+**3D modeling jobs can finish out of order.** I tied each job to the design revision it started from. Before saving a result, the worker checks that the revision is current and the job’s lease is still valid. This keeps a late result from overwriting a newer design. At sign-off, engineers can check the model, drawings and parts list against one revision.
 
 <a href="https://yuerancao2001.github.io/en/#projects/assembly"><picture><source media="(max-width: 700px)" srcset="./figures/compact/design-review.svg"><img src="./figures/design-review.svg" alt="Illustrative revision from a 24 mm bore to 30 mm. The older model is superseded and the current one goes to review. Explore the 3D assembly."></picture></a>
 
@@ -18,7 +18,7 @@ The web and desktop workspace I built brings specifications, calculations and 3D
 
 In offline simulations for water treatment, I used rolling forecasts to compare energy use across schedules that met water quality and equipment limits. In a separate manufacturing study, I validated a quality model on entire batches held out from training. I simulated process disturbances to quantify the trade-off between quality risk and the cost of adjusting process settings.
 
-**Backtests use only data available at forecast time.** A 10:00 forecast excludes a sample collected at 09:00 if the lab reports the result at 11:00.
+**Backtests use only data available at forecast time.** For a sample collected at 09:00, a lab result reported at 11:00 cannot inform the 10:00 forecast.
 
 <a href="https://yuerancao2001.github.io/en/#projects/forecast"><picture><source media="(max-width: 700px)" srcset="./figures/compact/forecast-cutoff.svg"><img src="./figures/forecast-cutoff.svg" alt="Illustrative water treatment forecast. The 10:00 forecast excludes the result reported at 11:00. Explore forecasting and historical replay."></picture></a>
 
