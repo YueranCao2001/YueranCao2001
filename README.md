@@ -1,34 +1,36 @@
-![Evren Cao · Forward Deployed Engineer](./evren.svg)
+[![Evren Cao · Forward Deployed Engineer](./evren.svg)](https://yuerancao2001.github.io/en/)
 
-I build **AI systems and industrial software for manufacturers**. On the factory floor, I work with operators to decide which tasks call for rules, predictive models or human judgment. My role spans system design, model validation, full-stack development and commissioning.
+**[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
+
+I build **AI systems and industrial software for manufacturers**. Recent work includes a design workspace powered by language models, forecasting tools and production monitoring software. I work with engineers and operators from the first site visit through model validation, full-stack development and commissioning.
 
 **Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
 
-### Engineering design with language models
+### [An AI workspace for engineering design](https://yuerancao2001.github.io/en/#projects/workspace)
 
-In the web and desktop workspace I built, engineers can request a design change in plain language. The language model locates the specification and extracts parameters. The software checks units, limits and permissions before calculations begin.
+Engineers use the web and desktop workspace I built to search specifications, run calculations and inspect 3D models in one conversation. The language model finds source passages and extracts parameters. The software checks units, limits and permissions.
 
-Each 3D modeling job is tied to a revision. If the engineer changes a dimension mid-calculation, a late result cannot overwrite the new design. Engineers can check the model, drawing and parts list against the same revision before sign-off.
+Suppose an engineer changes a bore from 24 to 30 mm while the first modeling job is still running. Before saving a result, the system checks that the job is still valid and the revision is current. An older job cannot overwrite the new design, even if it finishes last.
 
-![Illustrative design change from a 24 mm bore to a 30 mm bore, traced from the specification to the 3D model and drawing.](./figures/design-review.svg)
+[![Illustrative revision from a 24 mm bore to 30 mm. The older model is superseded and the current one goes to review. Explore the 3D assembly.](./figures/design-review.svg)](https://yuerancao2001.github.io/en/#projects/assembly)
 
-### Forecasting and process optimization
+### [Forecasting and process optimization](https://yuerancao2001.github.io/en/#projects/decisions)
 
-I built multi-step forecasting models and tested operating strategies in offline simulations. One study compared energy use across water treatment schedules that met the same quality limits. Another mapped the trade-off between product quality risk and the cost of adjusting process settings.
+I paired multi-step forecasts with offline simulations to compare energy use across water treatment schedules that met the same quality limits. In a separate manufacturing study, I tested a quality model on held-out production batches. A Pareto frontier showed the cost of adjusting process settings to reduce quality risk.
 
-My backtests use reporting times to prevent data leakage. In this example, a sample collected at 09:00 cannot inform a 10:00 forecast because the lab reports the result at 11:00.
+Backtests use the time each reading became available. A sample taken at 09:00 cannot inform a 10:00 forecast if the lab reports the result at 11:00.
 
-![Illustrative timeline showing why a lab result reported at 11:00 cannot inform a 10:00 forecast, even if the sample was collected at 09:00.](./figures/forecast-cutoff.svg)
+[![Illustrative water treatment forecast. The 10:00 forecast excludes the result reported at 11:00. Explore forecasting and historical replay.](./figures/forecast-cutoff.svg)](https://yuerancao2001.github.io/en/#projects/forecast)
 
-### Production software and field integration
+### [Production monitoring and on-site integration](https://yuerancao2001.github.io/en/#projects/integration)
 
-Equipment can acknowledge a command before a sensor registers the change. The monitoring tools I built put commands, acknowledgments and readings on one timeline, helping the site team distinguish communication faults from ordinary process delays.
+Equipment can acknowledge a command before a sensor registers any change. The monitoring tools I built align commands, device replies and sensor readings on one timeline. That helps site engineers distinguish a communication fault from a normal process delay.
 
-![Illustrative sequence. A command is sent at 0.0 seconds, acknowledged at 0.2 seconds and followed by a sensor response at 2.4 seconds.](./figures/commissioning.svg)
+[![Illustrative sequence. A command is sent at 0.0 seconds, acknowledged at 0.2 seconds and followed by a sensor response at 2.4 seconds. Explore on-site integration.](./figures/commissioning.svg)](https://yuerancao2001.github.io/en/#projects/integration)
 
-I also developed electronic batch records that preserve each correction and flag affected entries for review. At sites with limited connectivity, I package inference services for offline installation and test recovery after a disconnect.
+I also developed [electronic batch records](https://yuerancao2001.github.io/en/#projects/systems) that preserve original values and flag corrections for review. For sites with limited connectivity, I package inference services for [offline installation](https://yuerancao2001.github.io/en/#projects/deployment) and test recovery after network interruptions.
 
-### Tools and public benchmarks
+### [Tools and open experiments](https://yuerancao2001.github.io/en/#skills)
 
 **Models and data** · Python, PyTorch, Transformers, LoRA, scikit-learn, SciPy, SQL  
 **Applications and 3D** · TypeScript, React, Electron, Three.js, WebGL, C++  
@@ -40,9 +42,9 @@ I also developed electronic batch records that preserve each correction and flag
 
 **[SurgClip](https://ieeexplore.ieee.org/document/11582803)** · First author, CSCWD 2026 · [Code](https://github.com/YueranCao2001/surgclip) · [Retrieval results](https://github.com/YueranCao2001/surgclip/blob/main/results/overall_accuracy_summary.csv)
 
-The same instrument can appear in two consecutive surgical phases. SurgClip ranks seven phase descriptions for each frame. On the full Cholec80 index, the lightweight adapter I trained raised Top-1 accuracy by **33.78 percentage points**. The index includes training frames, so the comparison does not measure performance on unseen videos.
+SurgClip ranks seven surgical phase descriptions for each video frame. On the full Cholec80 index, the lightweight CLIP adapter I trained raised Top-1 accuracy by **33.78 percentage points**. The index includes training frames, so these scores do not measure performance on unseen videos.
 
-[![Across 184,578 frames, Top-1 rose from 17.77% to 51.55% and Top-5 from 83.96% to 96.18%.](./figures/phase-ranking.svg)](https://github.com/YueranCao2001/surgclip/blob/main/results/overall_accuracy_summary.csv)
+[![On 184,578 frames, Top-1 rose from 17.77% to 51.55% and Top-5 from 83.96% to 96.18%. See the paper, methods and evaluation.](./figures/phase-ranking.svg)](https://yuerancao2001.github.io/projects/surgclip/en/)
 
 In a separate [CPU benchmark](https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json), INT8 quantization reduced the adapter file size by **74.7%**, while latency rose from **0.0474 to 0.1605 ms** per call. Both measurements cover the adapter alone.
 
