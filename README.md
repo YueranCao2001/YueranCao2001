@@ -11,16 +11,16 @@
 
 **[Portfolio](https://yuerancao2001.github.io/en/)** · [Work](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
-At **Jincheng Technology** and **AIMS-Lab, Shanghai Jiao Tong University**, I build industrial AI systems with engineers and operators, from the first site visit through commissioning.
+I design and deliver industrial AI systems at **Jincheng Technology**, working with engineers and operators from the first site visit through full-stack development, commissioning and handover.
 
-- **[Engineering workspace](https://yuerancao2001.github.io/en/#projects/workspace/flow)** · An LLM traces inputs to specifications. Background jobs build 3D models, with revision and lease checks to prevent stale writes.
+- **[Engineering workspace](https://yuerancao2001.github.io/en/#projects/workspace/flow)** · An LLM traces inputs to specifications. Before a 3D model is saved, revision and lease checks prevent a late job from overwriting a newer design.
 - **[Process optimization](https://yuerancao2001.github.io/en/#projects/decisions/flow)** · Forecasts use only data available at decision time. Simulations show how feasible plans trade off quality and cost.
 - **[Commissioning](https://yuerancao2001.github.io/en/#projects/integration/flow)** · Comparing device acknowledgments with sensor readings helps isolate delays. Batch records preserve corrections across shifts.
 
-| Research & benchmarks | Result |
+| Engineering & research | Result |
 | --- | --- |
-| [SurgClip](https://yuerancao2001.github.io/en/#surgclip) · CSCWD 2026, first author | Top-1 rose from 17.77% to 51.55% on the full index, **including training frames**. [Code](https://github.com/YueranCao2001/surgclip) |
-| [Local inference](https://yuerancao2001.github.io/en/#projects/experiments) | At 1.25 requests/s, bursts of four raised p90 queue time from 7.24 to 1,482.70 ms. |
+| [Local inference](https://yuerancao2001.github.io/en/#projects/experiments) | At a fixed average of 1.25 requests/s, bursts of four raised p90 queue time from 7.24 to 1,482.70 ms. |
 | [LLM evaluation](https://yuerancao2001.github.io/en/#learning) | After DPO, further supervised training raised exact matches from 40 to 59 of 64 synthetic notices. |
+| [SurgClip](https://yuerancao2001.github.io/en/#surgclip) · CSCWD 2026, first author | Top-1 rose from 17.77% to 51.55% on the full index, **including training frames**. [Code](https://github.com/YueranCao2001/surgclip) |
 
 **Stack** · Python · PyTorch · FastAPI · TypeScript · Three.js · SQL · Docker
