@@ -1,11 +1,8 @@
 <a href="https://yuerancao2001.github.io/en/">
   <picture>
-    <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./figures/compact/evren-dark.svg" width="100%" height="112">
-    <source media="(max-width: 480px)" srcset="./figures/compact/evren-light.svg" width="100%" height="112">
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./figures/compact/evren-dark.svg" width="555" height="182">
-    <source media="(max-width: 767px)" srcset="./figures/compact/evren-light.svg" width="555" height="182">
-    <source media="(prefers-color-scheme: dark)" srcset="./figures/evren-dark.svg">
-    <img src="./figures/evren-light.svg" alt="Evren Cao · Forward Deployed Engineer" width="920" height="222">
+    <source media="(max-width: 480px)" srcset="https://yuerancao2001.github.io/assets/profile-v1/figures/compact/evren.svg" width="100%" height="112">
+    <source media="(max-width: 767px)" srcset="https://yuerancao2001.github.io/assets/profile-v1/figures/compact/evren.svg" width="555" height="182">
+    <img src="https://yuerancao2001.github.io/assets/profile-v1/evren.svg" alt="Evren Cao · Forward Deployed Engineer" width="920" height="222">
   </picture>
 </a>
 
