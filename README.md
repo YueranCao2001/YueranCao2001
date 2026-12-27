@@ -2,9 +2,9 @@
 
 **[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
-<p align="justify">I build <strong>AI tools and industrial software</strong> for the engineers who design equipment and the teams who run it. My work ranges from an LLM workspace for 3D design to forecasting and optimization systems for manufacturing. I work with site teams from the first visit through system design, full-stack development, commissioning and handover.</p>
+<p align="justify">I build <strong>AI tools and industrial software</strong> for the engineers who design equipment and the teams who run it. Projects include an LLM workspace for 3D design and systems that forecast production quality and compare operating strategies. I work directly with site teams from the first visit through system design, full-stack development, commissioning and handover.</p>
 
-**Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University · Minhang, Shanghai
+**Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory, Shanghai Jiao Tong University ·&nbsp;Minhang,&nbsp;Shanghai
 
 ### [Engineering design with language models](https://yuerancao2001.github.io/en/#projects/workspace)
 
