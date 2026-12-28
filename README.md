@@ -1,4 +1,4 @@
-<a href="https://yuerancao2001.github.io/en/"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/signature.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/signature.svg" alt="Evren Cao · Forward Deployed Engineer. Thousands of particles assemble the engineering workspace, from the project tree and 3D model to the verification panel."></picture></a>
+<a href="https://yuerancao2001.github.io/en/"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/signature.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/signature.svg" alt="Evren Cao · Forward Deployed Engineer. A point-cloud view of the workspace shows project files, a 3D robotic arm and a verification panel."></picture></a>
 
 **[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
@@ -10,7 +10,7 @@
 
 <p align="justify">Changing a shaft diameter can affect the fit of an entire assembly. In the web and desktop workspace I built, engineers describe the change in conversation. The language model retrieves the specifications, identifies affected parts and flags conflicting requirements. Once the engineer confirms the constraints, dedicated solvers calculate the dimensions. The system then measures the exported geometry independently and checks it against the calculations and drawings.</p>
 
-<a href="https://yuerancao2001.github.io/en/#projects/generation/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/design-review.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/design-review.svg" alt="Engineering tool calls and geometry verification. An illustrative 26 mm bore around a 24 mm shaft leaves 1 mm of radial clearance."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/generation/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/design-review.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/design-review.svg" alt="Engineering tool calls and geometry verification. A 26 mm bore around a 24 mm shaft leaves 1 mm of radial clearance in this example."></picture></a>
 
 <p align="justify"><strong>Long-running jobs survive a lost connection.</strong> The service tracks each job independently of the chat, so a browser can <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/3">reconnect and resume progress updates</a>. If another worker takes over, the service <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/4">checks ownership and the design revision</a> before saving the result. A late response from the original worker cannot overwrite a newer design.</p>
 
@@ -18,17 +18,17 @@
 
 <p align="justify">A sample collected at 09:00 and reported at 11:00 cannot inform a 10:00 forecast. I reconstruct the data available at each decision point, hold out complete production batches and measure errors by operating condition and <a href="https://yuerancao2001.github.io/en/#projects/forecast/flow/4">forecast horizon</a>. Timing matters as much as magnitude when operators need time to act.</p>
 
-<a href="https://yuerancao2001.github.io/en/#projects/alignment/flow"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/forecast-cutoff.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/forecast-cutoff.svg" alt="At the 10:00 forecast cutoff, a result reported at 11:00 is unavailable even though the sample was collected at 09:00."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/alignment/flow"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/forecast-cutoff.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/forecast-cutoff.svg" alt="At the 10:00 forecast cutoff, a result reported at 11:00 is unavailable even though the sample was collected at 09:00."></picture></a>
 
 <p align="justify">In offline manufacturing studies, I used differential evolution to search for feasible settings and compared quality risk against the cost of each adjustment. Simulating disturbances showed which plans would still meet the limits under changing conditions. Related work on water treatment and utility scheduling examined energy use, resource demand and how often equipment settings would need to change.</p>
 
-<a href="https://yuerancao2001.github.io/en/#projects/decisions/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/plan-choice.svg" alt="Illustrative optimization. At a risk limit of 55, the least-cost feasible plan changes from C to D under stress. With a limit of 25, only F is feasible."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/decisions/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/plan-choice.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/plan-choice.svg" alt="Illustrative optimization. At a risk limit of 55, the least-cost feasible plan changes from C to D under stress. With a limit of 25, only F is feasible."></picture></a>
 
 ### [Production software and commissioning](https://yuerancao2001.github.io/en/#projects/integration)
 
 <p align="justify">A controller can acknowledge a command well before a sensor records the physical response. During commissioning, I align commands, replies and readings to locate the first discrepancy, reproduce it in a simulator and verify the fix on site. Confirmed faults become regression tests.</p>
 
-<a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. A command at 0 s is acknowledged at 1 s. The sensor begins to respond at 4 s."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
 
 <p align="justify">The <a href="https://yuerancao2001.github.io/en/#projects/systems/flow/3">electronic batch records</a> I built preserve the original reading, the reason for a correction and the review decision across shifts. For <a href="https://yuerancao2001.github.io/en/#projects/deployment/flow/3">offline deployments</a>, I package models, indexes and dependencies together and walk the maintenance team through recovery tests.</p>
 
@@ -38,7 +38,7 @@
 
 <p align="justify">A model judge evaluated each answer for completeness and citation support without knowing which pipeline produced it. It accepted <strong>13 of 24 direct answers</strong> and <strong>24 of 24 evidence-first answers</strong>. This comparison covered 12 synthetic questions phrased two ways. It measured the two pipelines as a whole and did not include independent human review.</p>
 
-<a href="https://yuerancao2001.github.io/en/#projects/retrieval/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/evidence.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/evidence.svg" alt="In a synthetic retrieval test, a model judge accepted 13 of 24 direct answers and 24 of 24 structured answers."></picture></a>
+<a href="https://yuerancao2001.github.io/en/#projects/retrieval/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/evidence.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/evidence.svg" alt="In a synthetic retrieval test, a model judge accepted 13 of 24 direct answers and 24 of 24 evidence-first answers."></picture></a>
 
 <p align="justify"><a href="https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md">Local inference under burst traffic</a> · Two runs on the same machine each sent 80 requests at an average of 1.25 requests per second. Grouping requests into bursts of four every 3.2 seconds raised p90 queue time from <strong>7.24 ms</strong> with evenly spaced requests to <strong>1,482.70 ms</strong>.</p>
 
@@ -57,7 +57,7 @@
 
 <p align="justify">SurgClip ranks seven phase descriptions for each video frame. A lightweight adapter I trained for CLIP raised Top-1 accuracy from 17.77% to 51.55% <strong>(+33.78 percentage points)</strong> on the full Cholec80 index. This index includes training frames, so the result does not measure generalization to unseen surgeries.</p>
 
-<a href="https://yuerancao2001.github.io/projects/surgclip/en/"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/phase-ranking.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/phase-ranking.svg" alt="Full Cholec80 index, including training frames. Top-1 rose from 17.77% to 51.55% and Top-5 from 83.96% to 96.18%."></picture></a>
+<a href="https://yuerancao2001.github.io/projects/surgclip/en/"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v5/compact/phase-ranking.svg"><img src="https://yuerancao2001.github.io/assets/profile-v5/phase-ranking.svg" alt="Full Cholec80 index, including training frames. Top-1 rose from 17.77% to 51.55% and Top-5 from 83.96% to 96.18%."></picture></a>
 
 <p align="justify"><a href="https://yuerancao2001.github.io/en/#projects/efficiency/flow/4">INT8 quantization</a> <a href="https://github.com/YueranCao2001/surgclip/blob/main/results/int8_benchmark_summary.json">reduced the adapter file size by <strong>74.7%</strong></a>. On the <a href="https://github.com/YueranCao2001/surgclip/blob/main/scripts/benchmark_int8_analysis.py#L144-L145">same CPU</a>, adapter latency rose from 0.0474 ms per call in FP32 to 0.1605 ms in INT8, a <strong>3.39× slowdown</strong>.</p>
 
