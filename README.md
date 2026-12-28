@@ -2,17 +2,17 @@
 
 **[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
-<p align="justify">I build <strong>industrial AI systems and engineering software</strong> for design, production monitoring and decision support. As a Forward Deployed Engineer, I work on site with engineers and operators to test feasibility, identify risks and agree on what the software can do automatically and when a person needs to decide. That work shapes the architecture, the full-stack implementation and the acceptance tests we run during commissioning.</p>
+<p align="justify">As a Forward Deployed Engineer, I build <strong>industrial AI systems and engineering software</strong>, from LLM workspaces for design teams to closed-loop control systems on the production floor. Each project starts on site with engineers and operators. Together we decide what can run automatically, which decisions need review and how an operator can take over. Those decisions shape the architecture, the software I build and the tests we run during commissioning.</p>
 
 **Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory, Shanghai Jiao Tong University ·&nbsp;Minhang,&nbsp;Shanghai
 
 ### [LLM orchestration for engineering design](https://yuerancao2001.github.io/en/#projects/workspace)
 
-<p align="justify">I built an engineering workspace that translates natural-language requests into coordinated changes to 3D models and drawings. For example, an engineer can change the clearance around a shaft while keeping its diameter fixed. The language model identifies dependencies and flags conflicting specifications. Once the engineer confirms the constraints, a solver calculates the bore diameter. The workspace then measures the exported geometry and checks it against the calculation and drawing.</p>
+<p align="justify">The engineering workspace I built turns a design request into a set of changes an engineer can review. It maps requirements from documents and conversations to the parts they govern. For example, an engineer can change the clearance around a shaft while keeping its diameter fixed. The LLM flags missing or conflicting requirements. Once the engineer confirms the constraints, a solver calculates the bore diameter. The workspace measures the exported geometry and checks it against the drawing and calculation.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/generation/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/design-review.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/design-review.svg" alt="A 24 mm shaft slides through a 26 mm bore with 1 mm of radial clearance."></picture></a>
 
-<p align="justify"><strong>A long calculation can outlast the session that started it.</strong> After a disconnect, web and desktop clients <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/3">resume progress updates</a> without resubmitting the job. Before saving a result, the service <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/4">checks job ownership and the design revision</a> so an older calculation cannot overwrite a newer design.</p>
+<p align="justify"><strong>A long calculation can outlast the session that started it.</strong> After a disconnect, web and desktop clients <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/3">resume progress updates</a> from the latest saved state. Another worker can take over a stalled job. Before saving a result, the service <a href="https://yuerancao2001.github.io/en/#projects/workspace/flow/4">checks job ownership and the design revision</a> so an older calculation cannot overwrite a newer design.</p>
 
 ### [Time-series forecasting and constrained optimization](https://yuerancao2001.github.io/en/#projects/decisions)
 
@@ -20,13 +20,15 @@
 
 <a href="https://yuerancao2001.github.io/en/#projects/alignment/flow"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/forecast-cutoff.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/forecast-cutoff.svg" alt="At the 10:00 forecast cutoff, a result reported at 11:00 is unavailable even though the sample was collected at 09:00."></picture></a>
 
-<p align="justify">In offline manufacturing studies, I combined predictive models with differential evolution to weigh quality risk against adjustment cost. Simulating disturbances showed when the least expensive feasible plan would cross the risk limit. In water treatment and utility scheduling, I evaluated equipment schedules and load allocations by energy use, adherence to operating limits and the frequency of adjustments.</p>
+<p align="justify">For manufacturing quality studies, I used differential evolution to search for process settings and a Pareto frontier to compare risk with adjustment cost. Simulated disturbances exposed plans with too little margin. In a separate study of water treatment and utility scheduling, some plans that looked feasible violated operating limits when I reran the simulation at finer time steps. I screened those out before comparing energy use and switching frequency.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/decisions/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/plan-choice.svg" alt="Illustrative optimization. At a risk limit of 55, the least-cost feasible plan changes from C to D under stress. With a limit of 25, only F is feasible."></picture></a>
 
-### [Industrial software, integration and commissioning](https://yuerancao2001.github.io/en/#projects/integration)
+### [Industrial software and closed-loop control](https://yuerancao2001.github.io/en/#projects/integration)
 
-<p align="justify">I develop control software and integrate existing equipment with production monitoring systems. During commissioning, I align application commands, controller acknowledgments and sensor readings on one timeline. In the example below, the application receives a reply after one second. The first sensor change appears three seconds later. Replaying the sequence in a simulator helps distinguish communication delays from physical response and sampling delays. Cases verified on site become regression tests.</p>
+<p align="justify">I developed control software, integrated existing programs into a common monitoring interface and commissioned multiple control loops on site. Where several inputs shared one feedback signal, I checked whether the inputs had changed independently often enough to estimate their separate effects. That helped the team decide which inputs to model together and where to add measurements.</p>
+
+<p align="justify"><strong>A controller can acknowledge a command before the process responds.</strong> In the example below, the reply arrives at one second and the sensor first changes at four. Reading the controller output independently helps locate the delay. That same readback lets automatic control resume from the operator’s last adjustment after manual intervention.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
 
@@ -34,13 +36,13 @@
 
 ### [Document retrieval, LLM evaluation and inference](https://yuerancao2001.github.io/en/#projects/retrieval)
 
-<p align="justify">Technical requirements can span text, tables and footnotes. I combine OCR, layout analysis and retrieval so engineers can trace each answer to its source page. An analytics prototype uses read-only query tools to trace reported figures to the underlying records.</p>
+<p align="justify">I combine OCR, layout analysis and retrieval to trace technical requirements across text, tables and footnotes. Each answer links back to a source page. In an industrial analytics prototype, the LLM calls read-only tools that reconcile weekly totals with individual events. A single outage can span two weeks. Its duration belongs partly to each week, but the event still counts once across the full period. Ranking downtime by duration or by frequency can put different issues first.</p>
 
 <p align="justify">In a separate test, two pipelines used the same model and retrieved passages to answer 12 synthetic questions phrased two ways. One generated answers directly. The other extracted evidence and used code to check which terms applied and verify citations. A model judge scored completeness and citation support without knowing which pipeline produced each answer. It accepted <strong>13 of 24 direct answers</strong> and <strong>24 of 24 evidence-first answers</strong>. The comparison covered each pipeline as a whole and did not include independent human review.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/retrieval/flow/4"><picture><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/evidence.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/evidence.svg" alt="In a synthetic retrieval test, a model judge accepted 13 of 24 direct answers and 24 of 24 evidence-first answers."></picture></a>
 
-<p align="justify"><a href="https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md">Local inference under burst traffic</a> · Two test runs each sent 80 requests to the same machine at an average of 1.25 requests per second. With evenly spaced arrivals, p90 queue time was <strong>7.24 ms</strong>. Sending four requests every 3.2 seconds raised it to <strong>1,482.70 ms</strong>.</p>
+<p align="justify"><a href="https://github.com/YueranCao2001/learning-record/blob/main/practice/local-inference/stage-report.md">Local inference under burst traffic</a> · Two test runs each sent 80 requests to the same machine at an average of 1.25 requests per second. With evenly spaced arrivals, p90 queue time was <strong>7.24 ms</strong>. Sending four requests every 3.2 seconds raised it to <strong>1,482.70 ms</strong>. Separate overload tests tracked timeouts, queue rejections and how quickly the backlog cleared.</p>
 
 [Validated tool calls for data analysis](https://github.com/YueranCao2001/learning-record/blob/main/practice/industrial-data-analyst/README.md) · [Intent routing and out-of-scope requests](https://github.com/YueranCao2001/learning-record/blob/main/practice/intent-routing/model-card-rejection-v2.md) · [Retrieval and citation tests](https://github.com/YueranCao2001/learning-record/blob/main/practice/rag-baseline/closeout-20261222.md)
 
@@ -48,6 +50,7 @@
 
 **Models and inference** · PyTorch, Transformers, LoRA, OpenCLIP, ONNX Runtime  
 **Data and optimization** · Python, SQL, NumPy, SciPy, scikit-learn, time-series modeling  
+**Industrial systems** · System identification, physics-based modeling, residual learning, constrained optimization, multi-loop control  
 **Applications and 3D** · TypeScript, React, Electron, Three.js, WebGL, C++, [parametric modeling](https://yuerancao2001.github.io/en/#projects/assembly/flow) and [spatial review](https://yuerancao2001.github.io/en/#projects/graphics/flow)  
 **Services and delivery** · FastAPI, PostgreSQL, SQLite, Redis, Docker, Linux, Playwright, [resumable transfers](https://yuerancao2001.github.io/en/#projects/transfer/flow) and [offline deployment](https://yuerancao2001.github.io/en/#projects/deployment/flow)
 
