@@ -36,7 +36,9 @@
 
 ### [Document retrieval, LLM evaluation and inference](https://yuerancao2001.github.io/en/#projects/retrieval)
 
-<p align="justify">I combine OCR, layout analysis and retrieval to trace technical requirements across text, tables and footnotes. Each answer links back to a source page. In an industrial analytics prototype, the LLM calls read-only tools that reconcile weekly totals with individual events. A single outage can span two weeks. Its duration belongs partly to each week, but the event still counts once across the full period. Ranking downtime by duration or by frequency can put different issues first.</p>
+<p align="justify">I combine OCR, layout analysis and retrieval to trace technical requirements across text, tables and footnotes. Each answer links back to a source page. For an industrial reporting prototype, I combined model-generated query plans with fixed rules behind a read-only interface. An outage that spans two weeks contributes time to both weeks but counts as one event overall.</p>
+
+<p align="justify">In the <a href="https://github.com/YueranCao2001/learning-record/blob/main/practice/industrial-data-analyst/trials.md">sixth evaluation round</a>, the constrained system answered 36 of 40 questions about synthetic records correctly, compared with 25 for SQL generated against a weekly view. Of the 36 correct queries, the model planned 13 and fixed rules handled 23. None of the ten write requests reached the query executor.</p>
 
 <p align="justify">In a separate test, two pipelines used the same model and retrieved passages to answer 12 synthetic questions phrased two ways. One generated answers directly. The other extracted evidence and used code to check which terms applied and verify citations. A model judge scored completeness and citation support without knowing which pipeline produced each answer. It accepted <strong>13 of 24 direct answers</strong> and <strong>24 of 24 evidence-first answers</strong>. The comparison covered each pipeline as a whole and did not include independent human review.</p>
 
