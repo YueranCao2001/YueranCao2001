@@ -28,7 +28,7 @@
 
 <p align="justify">I brought new and existing controllers onto a common platform. If a unit goes offline, only the adjustments that depend on its readings pause. When two loops call for opposite actions from the same actuator, the controller weighs each deviation against its operating range and uses hysteresis to avoid rapid switching.</p>
 
-<p align="justify">Before enabling automatic control, I ran the new controllers in shadow mode and compared their recommendations with operator actions. During commissioning, I checked three signals separately. In this example, the software acknowledges the command after one second. The sensor first responds at four seconds. Reading the actuator output independently helps locate the delay.</p>
+<p align="justify">Before enabling automatic control, I ran the new controllers in shadow mode and compared their recommendations with operator actions. During commissioning, I checked the controller’s reply, the actuator output and the sensor reading separately. In the example below, the application receives the controller’s acknowledgment one second after sending the command. The sensor reading first changes at four seconds. Checking when the actuator output changed helps locate the delay.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/commissioning-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
 
@@ -44,7 +44,7 @@
 
 ### [LLM training and evaluation](https://yuerancao2001.github.io/en/#projects/experiments)
 
-<p align="justify">I fine-tune language and vision–language models with LoRA and QLoRA for document extraction, chart reading and intent routing. In routing tests, fine-tuning improved classification on supported requests but also let more unsupported requests through. I track both errors when setting the threshold for accepting a request.</p>
+<p align="justify">I fine-tune language and vision–language models with LoRA and QLoRA for document extraction, chart reading and intent routing. In one routing test, QLoRA raised macro F1 from 95.60% to 98.34% across 11 supported intents. The model incorrectly rejected one of 330 supported requests, down from six, but accepted four of 200 unsupported requests, up from two. I weigh the costs of both errors when setting the routing threshold.</p>
 
 ### [Technology stack](https://yuerancao2001.github.io/en/#skills)
 
