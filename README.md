@@ -2,9 +2,19 @@
 
 **[Website ↗](https://yuerancao2001.github.io/en/)** · [Projects](https://yuerancao2001.github.io/en/#projects) · [Experience](https://yuerancao2001.github.io/en/#experience) · [Contact](https://yuerancao2001.github.io/en/#contact)
 
-<p align="justify">As a Forward Deployed Engineer, I build <strong>industrial AI systems and engineering software</strong>, from LLM workspaces for design teams to closed-loop control on the production floor. On site, I walk through the process with engineers and operators. We decide what to automate, where human approval is essential and how operators can take over. Those decisions guide the system architecture and the acceptance tests we run during commissioning.</p>
+<p align="justify">As a Forward Deployed Engineer, I’m the technical owner of an <strong>AI and automation upgrade across an entire production workshop</strong>. The work spans more than a dozen process units. I model how they respond to changes in operating conditions, develop the control software and commission it on site. I also built an LLM workspace that lets design engineers trace a dimension in a 3D model back to the calculation and specification behind it.</p>
 
-**Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory, Shanghai Jiao Tong University ·&nbsp;Minhang,&nbsp;Shanghai
+**Jincheng Technology** · Artificial Intelligence and Micro Structure Laboratory (AIMS-Lab), Shanghai Jiao Tong University ·&nbsp;Minhang,&nbsp;Shanghai
+
+### [Workshop automation and closed-loop control](https://yuerancao2001.github.io/en/#projects/integration)
+
+<p align="justify">I designed the central control platform and am integrating the units in stages. Before enabling automatic control, I compare the proposed adjustments with actual operator decisions under the same conditions. If a measurement goes offline, the platform suspends only the adjustments that depend on it. Interlocks prevent two control loops from sending conflicting commands to a shared actuator. The <a href="https://yuerancao2001.github.io/en/#projects/integration">interactive workshop view</a> shows how a fault stays isolated while other units continue running.</p>
+
+<p align="justify"><strong>A controller can acknowledge a command before the process responds.</strong> In the example below, the application receives the reply one second after sending the command. The sensor reading first changes at four seconds. An independent check of the controller output helps distinguish communication delay from process lag. When an operator hands control back, the software reads the current output and resumes automatic control from that value.</p>
+
+<a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/commissioning-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
+
+<p align="justify">In the <a href="https://yuerancao2001.github.io/en/#projects/systems/flow/3">electronic batch record system</a> I built, operators can trace a correction across shifts to the original signed reading, the reason for the change and the review decision. If a confirmation is lost, retrying the same request returns the existing review record without creating a duplicate. For <a href="https://yuerancao2001.github.io/en/#projects/deployment/flow/3">offline deployments</a>, I package dependencies, models and indexes, then verify installation and recovery in the target environment.</p>
 
 ### [LLM orchestration for engineering design](https://yuerancao2001.github.io/en/#projects/workspace)
 
@@ -24,16 +34,6 @@
 
 <a href="https://yuerancao2001.github.io/en/#projects/decisions/flow/4"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/plan-choice-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/plan-choice.svg" alt="Illustrative optimization. At a risk limit of 55, the least-cost feasible plan changes from C to D under stress. With a limit of 25, only F is feasible."></picture></a>
 
-### [Industrial software and closed-loop control](https://yuerancao2001.github.io/en/#projects/integration)
-
-<p align="justify">I developed control software, integrated existing programs into a common monitoring interface and commissioned multiple control loops on site. When several inputs affected the same measured output, I checked whether the operating data contained enough independent variation to estimate each input’s effect. That helped the team decide which inputs to model together and where to add measurements.</p>
-
-<p align="justify"><strong>A controller can acknowledge a command before the process responds.</strong> In this example, the application receives the reply one second after sending the command. The sensor reading first changes at four seconds. An independent check of the controller output helps distinguish communication delay from process lag. When an operator hands control back, the software reads the current output and resumes automatic control from that value.</p>
-
-<a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/commissioning-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
-
-<p align="justify">In the <a href="https://yuerancao2001.github.io/en/#projects/systems/flow/3">electronic batch record systems</a> I built, operators can trace a correction across shifts to the original signed reading, the reason for the change and the review decision. If a confirmation is lost, retrying the same request returns the existing review record without creating a duplicate. For <a href="https://yuerancao2001.github.io/en/#projects/deployment/flow/3">offline deployments</a>, I package dependencies, models and indexes, then run acceptance and recovery tests with the maintenance team.</p>
-
 ### [Document retrieval, LLM evaluation and inference](https://yuerancao2001.github.io/en/#projects/retrieval)
 
 <p align="justify">I combine OCR, layout analysis and retrieval to trace technical requirements across text, tables and footnotes. Each answer links back to a source page. For an industrial reporting prototype, I combined model-generated query plans with fixed rules behind a read-only interface. An outage that spans two weeks contributes time to both weeks but counts as one event overall.</p>
@@ -52,7 +52,7 @@
 
 **Models and inference** · PyTorch, Transformers, LoRA, OpenCLIP, ONNX Runtime  
 **Data and optimization** · Python, SQL, NumPy, SciPy, scikit-learn, time-series modeling  
-**Industrial systems** · System identification, physics-based modeling, residual learning, constrained optimization, multi-loop control  
+**Industrial systems** · SCADA, system identification, physics-based modeling, residual learning, constrained optimization, multi-loop PI control  
 **Applications and 3D** · TypeScript, React, Electron, Three.js, WebGL, C++, [parametric modeling](https://yuerancao2001.github.io/en/#projects/assembly/flow) and [spatial review](https://yuerancao2001.github.io/en/#projects/graphics/flow)  
 **Services and delivery** · FastAPI, PostgreSQL, SQLite, Redis, Docker, Linux, Playwright, [resumable transfers](https://yuerancao2001.github.io/en/#projects/transfer/flow) and [offline deployment](https://yuerancao2001.github.io/en/#projects/deployment/flow)
 
