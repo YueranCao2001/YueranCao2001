@@ -12,7 +12,7 @@
 
 <a href="https://yuerancao2001.github.io/en/#projects/generation/flow/3"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/design-review-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/design-review-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/design-review.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/design-review.svg" alt="A 24 mm shaft slides through a 26 mm bore with 1 mm of radial clearance."></picture></a>
 
-<p align="justify">Large assemblies can take longer to rebuild than a browser session lasts. I moved CAD jobs to background workers so engineers can reconnect without starting over. Before saving a result, the service checks the design revision and which worker owns the job. A delayed result from a previous revision cannot overwrite a later edit.</p>
+<p align="justify">Rebuilding a large assembly can outlast a browser session. I moved CAD jobs to background workers so engineers can reconnect without restarting the build. The service saves a result only if the design revision is still current and the worker still owns the job. That keeps a late result from overwriting a newer edit.</p>
 
 ### [Time-series forecasting and constrained optimization](https://yuerancao2001.github.io/en/#projects/decisions)
 
@@ -20,7 +20,7 @@
 
 <a href="https://yuerancao2001.github.io/en/#projects/alignment/flow"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/forecast-cutoff-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/forecast-cutoff-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/forecast-cutoff.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/forecast-cutoff.svg" alt="At the 10:00 forecast cutoff, a result reported at 11:00 is unavailable even though the sample was collected at 09:00."></picture></a>
 
-<p align="justify">I simulate changes in production load to find plans that meet quality and throughput targets under stress. In the example below, the lowest-cost feasible plan shifts from C to D when the load changes. Tightening the risk limit from 55 to 25 leaves only F.</p>
+<p align="justify">I simulate changes in production load and rule out plans that miss quality or throughput targets. In the example below, the lowest-cost feasible plan changes from C to D as load shifts. Tightening the risk limit from 55 to 25 leaves F as the only feasible plan.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/decisions/flow/4"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/plan-choice-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/plan-choice.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/plan-choice.svg" alt="Illustrative optimization. At a risk limit of 55, the least-cost feasible plan changes from C to D under stress. With a limit of 25, only F is feasible."></picture></a>
 
@@ -28,7 +28,7 @@
 
 <p align="justify">I brought new and existing controllers onto a common platform. If a unit goes offline, only the adjustments that depend on its readings pause. When two loops call for opposite actions from the same actuator, the controller weighs each deviation against its operating range and uses hysteresis to avoid rapid switching.</p>
 
-<p align="justify">Before enabling automatic control, I ran the new controllers in shadow mode and compared their recommendations with operator actions. During commissioning, I checked the controller’s reply, the actuator output and the sensor reading separately. In the example below, the application receives the controller’s acknowledgment one second after sending the command. The sensor reading first changes at four seconds. Checking when the actuator output changed helps locate the delay.</p>
+<p align="justify">Before enabling automatic control, I ran the new controllers in shadow mode and compared their recommendations with operator actions. During commissioning, I checked the controller’s acknowledgment, actuator output and sensor reading separately. In the replay below, the application sends a command at 0 s, receives the acknowledgment at 1 s and sees the first change in the sensor reading at 4 s. An independent check of the actuator output helps locate the delay.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/integration/flow/3"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/commissioning-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/commissioning.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/commissioning.svg" alt="Illustrative commissioning trace. The application sends a command at 0 s and receives a reply at 1 s. The sensor records the first change at 4 s."></picture></a>
 
@@ -36,15 +36,15 @@
 
 ### [Engineering knowledge bases and retrieval](https://yuerancao2001.github.io/en/#projects/retrieval)
 
-<p align="justify">I built a shared search service for design teams and a local index for engineers working offline. Both preserve the revision, page and table headings behind each answer. I test whether a retrieved passage applies to the equipment in question and contains enough evidence to support the calculation.</p>
+<p align="justify">I built a shared search service for design teams and a local index for engineers working offline. Both let engineers trace an answer to the source document’s revision, page and table headings. I test whether each passage applies to the equipment in question and provides enough evidence to support the calculation.</p>
 
-<p align="justify">I compared two question-answering workflows on synthetic documents, using 12 questions phrased two ways each. Both used the same model and source passages. A model judge, blind to the method, accepted 13 of 24 direct answers and all 24 answers from the workflow that extracted evidence, applied rules and checked citations.</p>
+<p align="justify">I compared two workflows on synthetic documents using the same model and source passages. Each of 12 questions had two phrasings. An evaluator model scored the answers without knowing which workflow produced them. It accepted 13 of 24 direct answers and all 24 answers from the workflow that extracted evidence, applied rules and checked citations.</p>
 
 <a href="https://yuerancao2001.github.io/en/#projects/retrieval/flow/4"><picture><source media="(max-width: 1023px) and (prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/evidence-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://yuerancao2001.github.io/assets/profile-v4/evidence-still.svg"><source media="(max-width: 1023px)" srcset="https://yuerancao2001.github.io/assets/profile-v4/compact/evidence.svg"><img src="https://yuerancao2001.github.io/assets/profile-v4/evidence.svg" alt="In a synthetic retrieval test, a model judge accepted 13 of 24 direct answers and 24 of 24 evidence-first answers."></picture></a>
 
 ### [LLM training and evaluation](https://yuerancao2001.github.io/en/#projects/experiments)
 
-<p align="justify">I fine-tune language and vision–language models with LoRA and QLoRA for document extraction, chart reading and intent routing. In one routing test, QLoRA raised macro F1 from 95.60% to 98.34% across 11 supported intents. The model incorrectly rejected one of 330 supported requests, down from six, but accepted four of 200 unsupported requests, up from two. I weigh the costs of both errors when setting the routing threshold.</p>
+<p align="justify">I fine-tune language and vision–language models with LoRA and QLoRA for document extraction, chart reading and intent routing. In one routing test across 11 supported intents, QLoRA raised macro F1 from 95.60% to 98.34%. False rejections fell from six to one on 330 supported requests. False acceptances rose from two to four on 200 unsupported requests. I weigh the costs of both errors when setting the routing threshold.</p>
 
 ### [Technology stack](https://yuerancao2001.github.io/en/#skills)
 
